@@ -20,6 +20,7 @@ Mobile & AI engineer. I build iOS and Android apps and put machine learning on t
 
 ## Open source
 
+- [LiquidGlassMaterialKit](https://github.com/turkmenugur/LiquidGlassMaterialKit): Material 3 Expressive components in liquid glass for SwiftUI, drawn by one Metal shader
 - [corrective-rag](https://github.com/turkmenugur/corrective-rag): Corrective RAG agent in LangGraph with document grading and hallucination checks
 - [chatdb](https://github.com/turkmenugur/chatdb): Telegram bot that answers store questions with Gemini function calling
 - [createml-lab](https://github.com/turkmenugur/createml-lab): on-device image classifiers with Create ML, Core ML and Vision
